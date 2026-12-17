@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Каталог игр по настроению: атмосферные, уютные, пугающие и новогодние подборки.">
+<title>Игры по настроению — Каталог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Jura:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="./css/stylee.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg p-0">
+      <div class="container-fluid px-4 px-lg-0">
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Переключить навигацию">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <div class="header-spacer d-none d-xl-block"></div>
+
+          <ul class="navbar-nav header-nav ms-lg-auto ms-xl-0 me-lg-5 me-xl-0 mt-3 mt-lg-0 text-end text-lg-start">
+            <li class="nav-item">
+              <a class="header-link" href="home.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="header-link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="nav-item">
+              <a class="header-link no-action" href="#">Подборки</a>
+            </li>
+            <li class="nav-item">
+              <a class="header-link no-action" href="#">О проекте</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="content">
+
+    <form class="search" id="searchForm">
+      <div class="search-field">
+        <input type="text" id="searchInput" placeholder="Поиск по категории…" autocomplete="off" aria-label="Поиск по категории">
+        <div class="search-line"></div>
+      </div>
+      <button type="submit" class="search-btn" aria-label="Найти">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.5" y2="16.5"></line>
+        </svg>
+      </button>
+    </form>
+
+    <h1 class="caption">Категории</h1>
+
+    <div class="tags" id="tags">
+      <button type="button">Меланхолия</button>
+      <button type="button">Неон</button>
+      <button type="button">Эпичное</button>
+      <button type="button">Осенний вайб</button>
+      <button type="button">Позитивное</button>
+      <button type="button">Тоска</button>
+      <button type="button" data-category="scary">Пугающее</button>
+      <button type="button">Ностальгия</button>
+      <button type="button" data-category="newyear">Новогоднее</button>
+      <button type="button">Загадочное</button>
+      <button type="button">Эйфория</button>
+      <button type="button">Решимость</button>
+      <button type="button" data-category="cozy">Уютное</button>
+      <button type="button">Кинематографичное</button>
+      <button type="button">Беззаботность</button>
+      <button type="button">Вдохновение</button>
+      <button type="button">Ретро-настроение</button>
+      <button type="button">Свобода</button>
+      <button type="button" class="atmos" data-category="atmospheric">Атмосферно</button>
+      <button type="button">Холод</button>
+      <button type="button">Апатия</button>
+    </div>
+
+    <div class="results-head" id="resultsHead">
+      <span class="r1">Игры в категории</span>
+      <span class="r2" id="resultsName">Атмосферно</span>
+    </div>
+
+    <!-- Атмосферно -->
+    <div class="cards" id="cards-atmospheric" data-category="atmospheric">
+      <a class="card" href="bs.html">
+        <img src="./images/1.jpg" alt="Minecraft" loading="lazy">
+        <h3>Minecraft</h3>
+        <p>Звонящее одиночество и уют созидания в мире, где за стенами твоего дома всегда поджидает необычный мир.</p>
+      </a>
+      <article class="card">
+        <img src="./images/2.jpg" alt="No, I'm Not a Human" loading="lazy">
+        <h3>No, I'm Not a Human</h3>
+        <p>Абсурдная паранойя от отчаянных попыток сойти за «нормального» в чужеродном мире.</p>
+      </article>
+      <article class="card">
+        <img src="./images/3.jpg" alt="Sally Face" loading="lazy">
+        <h3>Sally Face</h3>
+        <p>Дружба служит единственным спасением от скрытого ужаса панельных многоэтажек.</p>
+      </article>
+      <article class="card">
+        <img src="./images/4.jpg" alt="The Convenience Store" loading="lazy">
+        <h3>The Convenience Store</h3>
+        <p>Удушающая терпкость чужого взгляда в спину, превращающая рутину ночной смены в тихий кошмар.</p>
+      </article>
+      <article class="card">
+        <img src="./images/5.jpg" alt="Who's Lila?" loading="lazy">
+        <h3>Who's Lila?</h3>
+        <p>Пугающая соловецкая долина, где ручная лепка эмоций на собственном лице медленно сводит с ума.</p>
+      </article>
+      <article class="card">
+        <img src="./images/6.jpg" alt="Silent Hill" loading="lazy">
+        <h3>Silent Hill</h3>
+        <p>Пробирающая до костей тревога в тумане города, который становится безжалостным зеркалом твоих внутренних травм.</p>
+      </article>
+    </div>
+
+    <!-- Уютное -->
+    <div class="cards" id="cards-cozy" data-category="cozy">
+      <article class="card">
+        <img src="./images/7.jpg" alt="название_уютное1" loading="lazy">
+        <h3>Unpacking</h3>
+        <p>распаковка вещей, уютный минимализм</p>
+      </article>
+      <article class="card">
+        <img src="./images/8.jpg" alt="название_уютное2" loading="lazy">
+        <h3>TheSims4</h3>
+        <p>жизнь симов, строительство и симуляция</p>
+      </article>
+      <article class="card">
+        <img src="./images/9.jpg" alt="название_уютное3" loading="lazy">
+        <h3>The Glade</h3>
+        <p>спокойный пазл, медитативная атмосфера</p>
+      </article>
+      <article class="card">
+        <img src="./images/10.jpg" alt="название_уютное4" loading="lazy">
+        <h3>Dorfromantik</h3>
+        <p>стратегическая укладка плиток, живописные пейзажи</p>
+      </article>
+      <article class="card">
+        <img src="./images/11.jpg" alt="название_уютное5" loading="lazy">
+        <h3>Townscaper</h3>
+        <p>строительство причудливых городов, процедурная генерация</p>
+      </article>
+      <article class="card">
+        <img src="./images/12.jpg" alt="название_уютное6" loading="lazy">
+        <h3>Outer Wilds</h3>
+        <p>космическое приключение, исследование и тайны</p>
+      </article>
+    </div>
+
+    <!-- Пугающее -->
+    <div class="cards" id="cards-scary" data-category="scary">
+      <article class="card">
+        <img src="./images/661.jpg" alt="название_пугающее1" loading="lazy">
+        <h3>Amnesia: The Dark Descent</h3>
+        <p>прячься от монстров, следи за рассудком</p>
+      </article>
+      <article class="card">
+        <img src="./images/662.jpg" alt="название_пугающее2" loading="lazy">
+        <h3>Outlast</h3>
+        <p> без оружия, снимай на камеру, беги и прячься</p>
+      </article>
+      <article class="card">
+        <img src="./images/663.jpg" alt="название_пугающее3" loading="lazy">
+        <h3>Phasmophobia</h3>
+        <p>ищи призраков в команде, собирай улики</p>
+      </article>
+      <article class="card">
+        <img src="./images/664.jpg" alt="название_пугающее4" loading="lazy">
+        <h3>Lethal Company</h3>
+        <p>собирай хлам на жутких лунах, не попадись монстрам</p>
+      </article>
+      <article class="card">
+        <img src="./images/665.jpg" alt="название_пугающее5" loading="lazy">
+        <h3>Five Nights at Freddy’s</h3>
+        <p>выживай ночью, следи по камерам за аниматрониками</p>
+      </article>
+      <article class="card">
+        <img src="./images/666.jpg" alt="название_пугающее6" loading="lazy">
+        <h3>Signalis</h3>
+        <p>ретро‑стилистика, тревожная атмосфера, научная фантастика</p>
+      </article>
+    </div>
+
+    <!-- Новогоднее -->
+    <div class="cards" id="cards-newyear" data-category="newyear">
+      <article class="card">
+        <img src="./images/761.jpg" alt="название_новогоднее1" loading="lazy">
+        <h3>Frostpunk</h3>
+        <p>выживание в ледяном городе, суровая зима</p>
+      </article>
+      <article class="card">
+        <img src="./images/762.jpg" alt="название_новогоднее2" loading="lazy">
+        <h3>Animal Crossing: New Horizons</h3>
+        <p>уютный остров, новогодние украшения и праздники</p>
+      </article>
+      <article class="card">
+        <img src="./images/763.jpg" alt="название_новогоднее3" loading="lazy">
+        <h3>It Takes Two </h3>
+        <p>кооперативное приключение, зимняя глава со снежками и катком</p>
+      </article>
+      <article class="card">
+        <img src="./images/764.jpg" alt="название_новогоднее4" loading="lazy">
+        <h3>Skyrim</h3>
+        <p>заснеженные просторы, морозные драконы</p>
+      </article>
+      <article class="card">
+        <img src="./images/765.jpg" alt="название_новогоднее5" loading="lazy">
+        <h3>Disney Dreamlight Valley</h3>
+        <p>волшебный мир, украшение локации к Рождеству</p>
+      </article>
+      <article class="card">
+        <img src="./images/766.jpg" alt="название_новогоднее6" loading="lazy">
+        <h3>SnowRunner</h3>
+        <p>вождение по сугробам, зимние трассы и испытания</p>
+      </article>
+    </div>
+
+    <p class="not-found" id="notFound">Ничего не нашлось. Попробуйте «атмосферное».</p>
+
+    <div class="dots" aria-hidden="true">…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xxl">
+      <div class="row g-4">
+        <div class="col-12 col-md-4 col-lg-3">
+          г. Санкт-Петербург,<br>
+          Россия
+        </div>
+        <div class="col-12 col-md-4 col-lg-4">
+          СПБГУПТД,<br>
+          прикладная информатика в<br>
+          дизайне
+        </div>
+        <div class="col-12 col-md-4 col-lg-5">
+          <div>Контактные данные: &nbsp;etoklyukva@yandex.ru</div>
+          <div class="mt-3">Design by Оля Иргизцева&copy;2026</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./javascript/catalog.js"></script>
+
+</body>
+</html>
