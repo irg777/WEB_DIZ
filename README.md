@@ -5,7 +5,7 @@
 ## Ссылки
 
 - [Макет проекта в Figma](https://www.figma.com/design/wvIuiELwUsnjzs4EJJqsir/Untitled?node-id=75-298&t=TZ5ejhBi7yC6rYgq-1).
-- [Локальный просмотр сайта](http://localhost:5173/home.html) после запуска сервера по инструкции ниже.
+- Просмотр сайта: https://irg777.github.io/WEB_DIZ/ 
 - Опубликованный сайт: https://github.com/irg777/WEB_DIZ.git
 
 ## Страницы
